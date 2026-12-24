@@ -2,6 +2,7 @@
   "name": "discovery-note-taker-ai",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Live notes, answered questions and an honest plan for a first client conversation.",
   "engines": {
     "node": ">=22.12"
