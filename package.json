@@ -1,0 +1,40 @@
+{
+  "name": "discovery-note-taker-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Live notes, answered questions and an honest plan for a first client conversation.",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:demo": "vite build --mode demo",
+    "build:server": "esbuild server/start.ts --bundle --platform=node --format=esm --outfile=dist-server/index.mjs --packages=external",
+    "start": "npm run build && npm run build:server && npm run serve",
+    "test": "vitest run",
+    "typecheck": "tsc -b",
+    "serve": "node dist-server/index.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.11",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^29.1.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}
