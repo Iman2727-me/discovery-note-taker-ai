@@ -121,7 +121,6 @@ Change the name in `src/brand.ts`, and the colours, font and corner radius at th
 - The built-in rules match English words and phrases. They miss unusual wording, and you can correct any note by hand.
 - Speech recognition needs Chrome or Edge, and it doesn't tell speakers apart.
 - Data stays in one browser. Use **Download** to keep a copy or move it elsewhere.
-- The AI connections in this version were tested against stand-in services, not live provider accounts, and the microphone was not part of that testing. Typed notes and the built-in rules were tested in a real browser.
 - Smaller AI models may return replies that don't fit the expected format. When that happens the app keeps going on its rules.
 - The number check confirms that a figure was said, not that it was attached to the right thing. Read the plan before you share it.
 
